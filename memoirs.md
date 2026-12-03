@@ -81,6 +81,7 @@ Computer Science at the University of Edinburgh
   - Perhaps/hopefully a friend might have reported it.  Would I tell someone that similar behaviour is unacceptable?  I don't like conflict, so I don't know.
   - Legacy of going to a paintball event with a group of high school friends; I didn't do well (I didn't really know what was going on, and was either too hurried or too scared a lot of the time)
   - Eventually disposed of it (how / when?  I can't remember.  I never set it off / lit it)
+  - Looking back it seems like a misperception of reality.  Maybe an (unrealistic) desire to be a hero, and perhaps ideated from computer games (in some ways a comfortable environment because they present a world that is less complicated, more understandable, and where failures in social interaction have less effect on the player.  I acknowledge that characters in games may be affected by social interaction failings (games developers asserting some morality on behaviour) -- I generally tended to always try to play pristine/good-alignment).
 
 Edina Software
 
