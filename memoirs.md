@@ -158,6 +158,10 @@ Iteris / Berkeley Transportation Systems
 - Solr
 - Team lunches and noodles
 
+Melissa
+ - Met via a reddit meetup at The Blackthorn pub, inner sunset
+ - Ray Davies at The Fillmore
+
 Lyft
 
 - Interview with Uber
