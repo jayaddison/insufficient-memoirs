@@ -149,6 +149,7 @@ Relocation to San Francisco
 - 22nd Street
 - The Matrix, 20th anniversary screening
   - Bicycle trailer + projector + bicycle generator on Angel Island
+- MRHS / KPH radio station visit
 
 Mido
 
@@ -181,6 +182,7 @@ Lyft
 - Fraud team
 - Back to payments team
 - Security team
+  - Dr. Enigma talk
 - Initiating production ride database deletion
 - Tuesday payments from Linea coffee shop
 - Site outage caused by deploying bad PHP code
