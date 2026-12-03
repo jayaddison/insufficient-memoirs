@@ -126,6 +126,7 @@ Skyscanner
 Hacklab
 
 Yara
+- Vermouth mixup (Aperol Spritz)
 
 Meltwater
 - Team in Budapest
