@@ -33,7 +33,6 @@ Text-based file formats with simple syntax, and HTML are two technologies that I
 Flora Stevenson's Primary School
 
 Edinburgh Academy ('Prep' school)
-
 - Had a good time in P4 in particular - learned to learn, and to be enthusiastic about it
 - Subsequently I was taught by John Brownlee, a child abuser who had been relocated from teaching at the Academy's secondary school
 - On leaving I thought back on my time at the school as an elite, privileged education
@@ -41,32 +40,31 @@ Edinburgh Academy ('Prep' school)
 - I struggled to keep up during running sessions
 
 George Heriot's School
- - AOL / stalking behaviour
- - Constructor / German test cheating
- - TI-83 'game'
- - First became aware that my dietary problems might not be normal
-   - I think this only surfaced as shame; it would be a long time before I began to think about digestion, nutrition and gut health
- - Usually given a lift to/from school (although lived relatively nearby - it did not occur to me to walk for a long time)
- - Molested two women; one on the Mound (Australian woman, noticeably older than me; forcibly kissed and requested more; declined.  that incident followed on from drinking alcohol, likely underage at the time). another was a teenage/near-peer girl whose breasts I allegedly grabbed from behind.  I do remember ogling them, and I remember that we were in Bertie's bar (a frequent underage haunt -- unrelated to the Bertie's fish and chip shop.  this incident involved Kieran and Kenny, both of whom have talked to me about things related to the UK security services.  Kieran helped me to attempt to get closer to Yara at one point (wherein she realised straight away I was not acting on my own).  Kenny I helped with copying of some images from an SD card from Hong Kong (?) for his sister who had been teaching English at a primary school)
+- AOL / stalking behaviour
+- Constructor / German test cheating
+- TI-83 'game'
+- First became aware that my dietary problems might not be normal
+  - I think this only surfaced as shame; it would be a long time before I began to think about digestion, nutrition and gut health
+- Usually given a lift to/from school (although lived relatively nearby - it did not occur to me to walk for a long time)
+- Molested two women; one on the Mound (Australian woman, noticeably older than me; forcibly kissed and requested more; declined.  that incident followed on from drinking alcohol, likely underage at the time). another was a teenage/near-peer girl whose breasts I allegedly grabbed from behind.  I do remember ogling them, and I remember that we were in Bertie's bar (a frequent underage haunt -- unrelated to the Bertie's fish and chip shop.  this incident involved Kieran and Kenny, both of whom have talked to me about things related to the UK security services.  Kieran helped me to attempt to get closer to Yara at one point (wherein she realised straight away I was not acting on my own).  Kenny I helped with copying of some images from an SD card from Hong Kong (?) for his sister who had been teaching English at a primary school)
 
-- UESC CS UKTFCL
- - Ashamed in retrospect about the way I behaved
- - Difficulty scheduling / being on time
- - Did not want to play computer games often with school peers
- - ICQ -- maybe 10481443 iirc
-   - Spamming: DoS / temporarily disconnected?
- - My computer hacked by Iain (spud-u-like; learned to reinstall the OS, be more careful about installing software)
- - https://web.archive.org/web/20051230205001/http://ecsl.far2cool.com/clan.aspx?CID=142
- - Raptors / desert eagle
-- EdExchange
- - https://web.archive.org/web/20030603200701/http://www.edexchange.co.uk/PostAdvert.aspx
+UESC CS UKTFCL
+- Ashamed in retrospect about the way I behaved
+- Difficulty scheduling / being on time
+- Did not want to play computer games often with school peers
+- ICQ -- maybe 10481443 iirc
+  - Spamming: DoS / temporarily disconnected?
+- My computer hacked by Iain (spud-u-like; learned to reinstall the OS, be more careful about installing software)
+- https://web.archive.org/web/20051230205001/http://ecsl.far2cool.com/clan.aspx?CID=142
+- Raptors / desert eagle
+
+EdExchange
+- https://web.archive.org/web/20030603200701/http://www.edexchange.co.uk/PostAdvert.aspx
 
 Registers of Scotland
-
 - First munro climb
 
 Gap year travel to San Francisco, Portland, Seattle and Vancouver
-
 - Sega Dreamcast (?) Tennis
 - Minigolf
 - Visit to Sun (Newark?)
@@ -75,7 +73,6 @@ Gap year travel to San Francisco, Portland, Seattle and Vancouver
 - Hosted for a couple of days on Mercer island
 
 Computer Science at the University of Edinburgh
-
 - Lived in rented accommodation for the duration; firstly on Parkside Terrace, later moved to Warrender Park Crescent
 - Carried a smoke grenade in my backpack for some time during 1st year
   - Seems unacceptable and mentally unbalanced to me in hindsight
@@ -85,13 +82,11 @@ Computer Science at the University of Edinburgh
   - Looking back it seems like a misperception of reality.  Maybe an (unrealistic) desire to be a hero, and perhaps ideated from computer games (in some ways a comfortable environment because they present a world that is less complicated, more understandable, and where failures in social interaction have less effect on the player.  I acknowledge that characters in games may be affected by social interaction failings (games developers asserting some morality on behaviour) -- I generally tended to always try to play pristine/good-alignment).
 
 Edina Software
-
 - XSLT and FOP
 - Gaming at the office
 - Festive event in Stockbridge
 
 Sun Microsystems
-
 - Living in a hotel in Newark (California) for a year
 - AIESEC / Get Golden
 - Volvo
@@ -101,7 +96,6 @@ Sun Microsystems
 Clare
 
 Skyscanner
-
 - Radisson Blu
 - The Bourse
  - Had visited before, many years earlier
@@ -134,7 +128,6 @@ Hacklab
 Yara
 
 Meltwater
-
 - Team in Budapest
 - Central Street, Haight Ashbury
 - Conference with Findwise in Stockholm
@@ -143,7 +136,6 @@ Meltwater
   - They recovered fine, to my knowledge, but even so I feel that I should have visited
 
 Relocation to San Francisco
-
 - Hartford Street
 - Fair Oaks
 - 22nd Street
@@ -154,23 +146,21 @@ Relocation to San Francisco
 Mido
 
 Iteris / Berkeley Transportation Systems
-
 - Jupiter
 - Solr
 - Team lunches and noodles
 
 201x
- - Global Reddit Meetup Day (Golden Gate Park)
- - I'm not certain what year this was
- - Offered someone visiting my couch to sleep on for the night
- - Jealous of someone's The World's End (Edgar Wright film) t-shirt (that might help place the year)
+- Global Reddit Meetup Day (Golden Gate Park)
+- I'm not certain what year this was
+- Offered someone visiting my couch to sleep on for the night
+- Jealous of someone's The World's End (Edgar Wright film) t-shirt (that might help place the year)
 
 Melissa
- - Met via a reddit meetup at The Blackthorn pub, inner sunset
- - Ray Davies at The Fillmore
+- Met via a reddit meetup at The Blackthorn pub, inner sunset
+- Ray Davies at The Fillmore
 
 Lyft
-
 - Interview with Uber
 - Clara Street
 - Harrison Street
@@ -194,13 +184,11 @@ Kate
 St Helena / Ascension islands
 
 2018 bicycle adventure with Kate
-
 - Museum of soda
 - Blue's Bikes
 - Historic railway with re-enactment
 
 Return to the United Kingdom
-
 - Dad's health
 - Yeaman Place
  - Eventually decided to rescind green card status and did so
@@ -218,32 +206,27 @@ Father's Death
 Pandemic
 
 Collabora
-
 - Construction during first week
 - I didn't participate in video-presenting my home
 - Wordle
 - Chronophage
 
 2022 solo bicycle adventure to Milan
-
 - Worries about leaving my bicycle parked unlocked near construction work, and lack of social deft in moving it slightly and then locking it
 - Upcycle bicycle cafe in Milan in the summer sun
 - Cycling in the early hours of the morning through Milan to the train station, passing towered archways
 
 The Melting Pot
-
 - Old sugar warehouse
 - Downstairs from and near The Stamp Office (formerly a Skyscanner HQ)
 
 Richard
-
 - A friend from university - always full of energy and encouragement, and patient and good at explaining things.  Frequent coffee drinker and computer gamer.  Excellent at network protocol programming, from what I remember of our Computer Science assignments.
 - He seemed to get into some trouble in life after a long-term breakup in Canada.
 - He traveled to Edinburgh in I think 2024, without a permanent place to live, and asked for my help, amongst others.  I was not prepared to help, and scared.
 - He died shortly after - I do not know the details of how he passed, and I did not go to any funeral for him; I left a message and a donation to a cause if I remember correctly.  He had a brother and I think a sister - I had met his brother a few times, and I'm not sure if I met his sister.
 
 Travel to Ipswich
-
 - On my return to the United Kingdom after a visit to Europe in 2024 with my bicycle, I forgot to bring my messenger bag with me on a ferry - I had left it on a bench on a pier near Harwich; most of my other belongings (including essentials such as my passport) were in my panniers and the bag had slipped my mind.
 - It would have taken a relatively long time to take the ferry back and then back again to continue onwards.  I was not sure where I had left the bag at that point, and phoned a cafe in case that's where I'd left it.
 - I decided to continue onwards and hope that it would be found.  I was with another cyclist; she checked I was doing OK and had the essentials I needed.
