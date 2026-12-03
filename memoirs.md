@@ -127,6 +127,7 @@ Skyscanner
  - Snowscanner
  - Trains
  - Festive event at The Botanics (John Hope Gateway)
+ - Banana Row jam sessions
 
 Hacklab
 
