@@ -95,6 +95,8 @@ Sun Microsystems
 - Living in a hotel in Newark (California) for a year
 - AIESEC / Get Golden
 - Volvo
+- Bought a bass guitar (Ibanez) and small practice amp
+  - Brought the bass guitar back to Edinburgh with me
 
 Clare
 
