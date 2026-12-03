@@ -75,6 +75,13 @@ Gap year travel to San Francisco, Portland, Seattle and Vancouver
 
 Computer Science at the University of Edinburgh
 
+- Lived in rented accommodation for the duration; firstly on Parkside Terrace, later moved to Warrender Park Crescent
+- Carried a smoke grenade in my backpack for some time during 1st year
+  - Seems unacceptable and mentally unbalanced to me in hindsight
+  - Perhaps/hopefully a friend might have reported it.  Would I tell someone that similar behaviour is unacceptable?  I don't like conflict, so I don't know.
+  - Legacy of going to a paintball event with a group of high school friends; I didn't do well (I didn't really know what was going on, and was either too hurried or too scared a lot of the time)
+  - Eventually disposed of it (how / when?  I can't remember.  I never set it off / lit it)
+
 Edina Software
 
 - XSLT and FOP
