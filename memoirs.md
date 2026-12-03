@@ -158,6 +158,11 @@ Iteris / Berkeley Transportation Systems
 - Solr
 - Team lunches and noodles
 
+201x
+ - Global Reddit Meetup Day (Golden Gate Park)
+ - I'm not certain what year this was
+ - Offered someone visiting my couch to sleep on for the night
+
 Melissa
  - Met via a reddit meetup at The Blackthorn pub, inner sunset
  - Ray Davies at The Fillmore
