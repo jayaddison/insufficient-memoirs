@@ -136,6 +136,8 @@ Meltwater
 - Central Street, Haight Ashbury
 - Conference with Findwise in Stockholm
 - Company offsite in Mexico
+- Failed to visit colleague in hospital despite claiming and believing that I should do (I was apprehensive and scared about visiting for some reason)
+  - They recovered fine, to my knowledge, but even so I feel that I should have visited
 
 Relocation to San Francisco
 
