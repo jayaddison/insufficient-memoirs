@@ -162,6 +162,7 @@ Iteris / Berkeley Transportation Systems
  - Global Reddit Meetup Day (Golden Gate Park)
  - I'm not certain what year this was
  - Offered someone visiting my couch to sleep on for the night
+ - Jealous of someone's The World's End (Edgar Wright film) t-shirt (that might help place the year)
 
 Melissa
  - Met via a reddit meetup at The Blackthorn pub, inner sunset
