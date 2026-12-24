@@ -129,6 +129,10 @@ Yara
 - Vermouth mixup (Aperol Spritz)
 
 Meltwater
+- Sales office in Edinburgh
+  - My experience was that many sales staff pitched to individuals (decision-makers, in industry parlance) at small organisations (including some charities I think?)
+  - The Meltwater Buzz product was often pre-loaded a few days before demos took place, using data specific to that customer
+    - This is because without this preloading, few relevant results for the prospective customer would be found during the demo (the system did not have the ability/capacity to retrieve the entire 'firehose' -- and some data sources did not provide any complete stream of their social event data)
 - Team in Budapest
 - Central Street, Haight Ashbury
 - Conference with Findwise in Stockholm
